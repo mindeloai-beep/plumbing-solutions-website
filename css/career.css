@@ -66,3 +66,9 @@
 .career-reveal[hidden] { display: none; }
 .career__form .form-group textarea { min-height: 110px; }
 .career__form .form-submit .btn { gap: 0.6rem; }
+
+/* Two submit buttons (WhatsApp + email): wrap on desktop, stack full-width on phones */
+.form-submit .btn { margin: 0 0.5rem 0.5rem 0; }
+@media (max-width: 600px) {
+  .form-submit .btn { display: flex; width: 100%; justify-content: center; margin-right: 0; box-sizing: border-box; }
+}
