@@ -120,7 +120,7 @@ can safely do so, turn off the water at the main valve while they wait.
 Hiring roles listed on the application: Licensed Plumber, Plumber's Assistant, Apprentice,
 Maintenance Technician, Office/Administrative. Benefits: Sagicor health insurance, national
 holidays, paid vacation, uniforms provided. Requirements: active Republic Bank account,
-up-to-date immunization, own basic tools (including hack blades). Point them to the
+up-to-date immunization, their own tools. Point them to the
 [Career page](/career.html). To apply, they email their CV (the address is on the Career page;
 if they can't see it, they can call the office for it) with the position,
 their experience, expected salary, start date and two references. For questions about a role,

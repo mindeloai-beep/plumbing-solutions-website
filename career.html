@@ -57,7 +57,7 @@
         <p class="eyebrow">Apply Now</p>
         <h2 id="apply-title">Job Application Form</h2>
         <div class="divider"></div>
-        <p class="career-note"><strong>Before you apply:</strong> Please make sure the information you give is accurate. Applicants need an active Republic Bank account and up-to-date immunisations.</p>
+        <p class="career-note"><strong>Before you apply:</strong> Please make sure the information you give is accurate. Applicants need an active Republic Bank account, their own tools and up-to-date immunisations.</p>
 
         <!-- Submits to WhatsApp (see script below). No backend: builds a pre-filled message and opens wa.me. Required fields are enforced natively. -->
         <form id="career-form" class="career__form" name="career-application">
@@ -124,15 +124,9 @@
               </div>
             </div>
 
-            <div class="form-row form-row--2">
-              <div class="form-group">
-                <label for="age">Age</label>
-                <input id="age" name="age" type="number" min="16" max="80" inputmode="numeric">
-              </div>
-              <div class="form-group">
-                <label for="dob">Date of birth</label>
-                <input id="dob" name="dob" type="date">
-              </div>
+            <div class="form-group">
+              <label for="dob">Date of birth</label>
+              <input id="dob" name="dob" type="date">
             </div>
 
             <div class="form-group">
@@ -169,7 +163,13 @@
               </div>
             </fieldset>
 
-            <!-- "Do you have your own tools?" (Yes / No) goes here once management approves the question. Not shown yet. -->
+            <fieldset class="yn">
+              <legend>Do you have your own tools? <span class="req" aria-hidden="true">*</span></legend>
+              <div class="radio-group">
+                <label class="radio-option"><input type="radio" name="tools" value="Yes" required> Yes</label>
+                <label class="radio-option"><input type="radio" name="tools" value="No" required> No</label>
+              </div>
+            </fieldset>
           </fieldset>
 
           <fieldset>
@@ -286,14 +286,14 @@
             ['Email', val('email')],
             ['Residential address', val('address')],
             ['Mailing address', val('mailingAddress')],
-            ['Age', val('age')],
             ['Date of birth', val('dob') && fmtDate(val('dob'))],
             ['ID type', val('idType')]
           ]],
           ['PERMIT & BANK', [
             ["Valid driver's permit", val('permit')],
             ['Permit issue date', val('permitDate') && fmtDate(val('permitDate'))],
-            ['Active Republic Bank account', val('bank')]
+            ['Active Republic Bank account', val('bank')],
+            ['Own tools', val('tools')]
           ]],
           ['EXPERIENCE & AVAILABILITY', [
             ['Plumbing experience', val('experience')],
