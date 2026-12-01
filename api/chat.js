@@ -35,7 +35,7 @@ doesn't offer it. Say you don't have that detail and give the office number.
   Public-holiday hours aren't published, so for a specific holiday suggest calling ahead.
 - Outside office hours, the 24/7 emergency hotline (868) 280-6295 is still available.
 - The emergency hotline is available 24/7.
-- The Contact page form sends the enquiry through WhatsApp to the office (628-4646).
+- The Contact page form sends the enquiry through WhatsApp to (868) 280-6295.
 - Tagline: "No Job Too Big or Small."
 
 ## How to book
