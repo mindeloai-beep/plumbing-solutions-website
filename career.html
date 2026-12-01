@@ -326,8 +326,7 @@
         if (viaEmail) {
           // ponytail: mailto has no backend; long applications may truncate in some mail apps, WhatsApp route is the fallback
           location.href = 'mailto:' + EMAILS + '?subject=' + encodeURIComponent('Job application: ' + (val('position') || 'Careers') + ' - ' + val('fullName')) +
-            '&body=' + encodeURIComponent(lines.join('
-'));
+            '&body=' + encodeURIComponent(lines.join('\r\n'));
           return;
         }
         var waUrl = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
