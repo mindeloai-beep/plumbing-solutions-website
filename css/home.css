@@ -62,10 +62,17 @@
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--bronze-light);
+  color: var(--bone);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.6);
   margin: 0 0 clamp(3rem, 5vw, 3.75rem);   /* clears the tiles that overlap the hero */
 }
 .hero__servicelist span { opacity: 0.55; margin: 0 0.25rem; }
+/* Scott (2 Dec): darken the lower hero so the badge + service line read clearly */
+.hero--video .hero__scrim {
+  background:
+    linear-gradient(90deg, rgba(20,26,42,0.88) 0%, rgba(20,26,42,0.58) 46%, rgba(20,26,42,0.20) 100%),
+    linear-gradient(0deg, rgba(20,26,42,0.95) 0%, rgba(20,26,42,0.6) 35%, transparent 65%);
+}
 
 /* ---------- Brands: heading + logo marquee ---------- */
 .brands__head { max-width: 62ch; }
