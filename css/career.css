@@ -45,6 +45,8 @@
   border-radius: var(--radius-sm);
   color: var(--warm-text);
 }
+/* Long email addresses (operations@plumbingsolutionstt.com) wrap instead of overflowing on narrow phones */
+.career-note a { overflow-wrap: anywhere; }
 .career-apply .req { color: var(--bronze); }
 .career-apply .opt { font-weight: 400; color: var(--stone-ink); font-size: 0.85em; text-transform: none; letter-spacing: 0; }
 .career-apply .form-group > label + .form-hint { margin: -0.15rem 0 0.5rem; }
