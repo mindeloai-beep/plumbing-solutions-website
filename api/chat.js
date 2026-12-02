@@ -121,8 +121,8 @@ Hiring roles listed on the application: Licensed Plumber, Plumber's Assistant, A
 Maintenance Technician, Office/Administrative. Benefits: Sagicor health insurance, national
 holidays, paid vacation, uniforms provided. Requirements: active Republic Bank account,
 up-to-date immunization, their own tools. Point them to the
-[Career page](/career.html). To apply, they fill in the form on the Career page (it sends by WhatsApp),
-or email their CV to warehouse@plumbingsolutionstt.com and operations@plumbingsolutionstt.com with the position,
+[Career page](/career.html). To apply, they email their CV to warehouse@plumbingsolutionstt.com and
+operations@plumbingsolutionstt.com (or use the form on the Career page, by email or WhatsApp) with the position,
 their experience, expected salary, start date and two references. For questions about a role,
 they can call the office at (868) 628-4646.
 
