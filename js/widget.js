@@ -43,11 +43,12 @@
 
   function renderText(text) {
     return text
-      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-      .replace(/\[([^\]]+)\]\(([^)]+)\)/g, function (_, label, url) {
-        let clean = url.trim();
-        if (!clean.startsWith('/') && !clean.startsWith('http')) clean = '/' + clean;
-        return '<a href="' + clean + '" target="_self">' + label + '</a>';
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, label, url) {
+        if (/^(https:|tel:)/.test(url)) { // WhatsApp and call links; https opens beside the site
+          return '<a href="' + url + '"' + (url.startsWith('https:') ? ' target="_blank" rel="noopener"' : '') + '>' + label + '</a>';
+        }
+        return '<a href="/' + url.replace(/^\/+/, '') + '">' + label + '</a>'; // site pages only
       })
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/\n/g, '<br>');
@@ -107,9 +108,21 @@
     isOpen ? closeChat() : openChat();
   });
 
+  // Quick-select options from the welcome message: buttons ask Piper, links (call / WhatsApp) just go.
+  const quick = document.getElementById('chat-quick');
+  if (quick) {
+    quick.addEventListener('click', function (e) {
+      const b = e.target.closest('button');
+      if (!b || isBusy) return;
+      input.value = b.textContent;
+      send();
+    });
+  }
+
   async function send() {
     const text = input.value.trim();
     if (!text || isBusy) return;
+    if (quick) quick.remove();
 
     input.value = '';
     isBusy = true;

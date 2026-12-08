@@ -99,6 +99,15 @@
 .chat-bubble a { color: var(--teal-ink); text-decoration: underline; }
 .chat-msg.user .chat-bubble a { color: var(--turq-light); }
 
+/* quick-select options under the welcome message */
+.chat-quick { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chat-quick button, .chat-quick a {
+  font: inherit; font-size: 0.8rem; line-height: 1.2;
+  padding: 0.45rem 0.75rem; border-radius: 999px; cursor: pointer;
+  background: #fff; color: var(--sea); border: 1px solid var(--sea); text-decoration: none;
+}
+.chat-quick button:hover, .chat-quick a:hover, .chat-quick button:focus-visible, .chat-quick a:focus-visible { background: var(--sea); color: #fff; }
+
 .chat-typing { display: inline-flex; gap: 4px; align-items: center; }
 .chat-typing span {
   width: 7px;
