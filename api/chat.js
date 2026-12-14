@@ -51,7 +51,7 @@ Established: 1997
 Address: #41 Mucurapo Road, St. James, Trinidad
 Sister company: Bath & Kitchen Design Centre
 Brand message: Your plumbing partner since 1997.
-Website: https://plumbing-solutions-website.vercel.app
+Website: https://plumbingsolutionstt.com
 Office WhatsApp: (868) 280-6295
 WhatsApp link: https://wa.me/18682806295
 Office telephone: (868) 628-4646
